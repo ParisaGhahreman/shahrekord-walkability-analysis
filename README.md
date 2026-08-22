@@ -57,9 +57,15 @@ Data Source and Attribution
 
 Pedestrian-network, building, and point-of-interest data were derived from OpenStreetMap. Please comply with OpenStreetMap attribution and data-use requirements when reusing these data.
 
-Citation
+## Citation
 
-Please cite this repository using the metadata in CITATION.cff. A DOI will be added after version v1.0.0 is archived through Zenodo.
+Please cite this repository using the metadata in CITATION.cff.
+
+## DOI
+
+Version 1.0.0 of this repository is archived on Zenodo:
+
+[https://doi.org/10.5281/zenodo.22056830](https://doi.org/10.5281/zenodo.22056830)
 
 License
 
