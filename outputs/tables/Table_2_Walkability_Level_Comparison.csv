@@ -1,0 +1,4 @@
+﻿walkability_class,Cells,Mean_score,Mean_street_density,Mean_intersection_density,Mean_priority_services,Mean_service_diversity
+Low,40,8.93,18.5,53.67,0.57,0.35
+Moderate,40,37.57,40.65,157.91,3.65,2.0
+High,40,71.52,56.58,274.78,14.4,4.08

@@ -1,0 +1,17 @@
+# Python and Jupyter temporary files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.virtual_documents/
+
+# OSMnx download cache (recreated automatically)
+cache/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Environment folders
+.venv/
+venv/
+env/

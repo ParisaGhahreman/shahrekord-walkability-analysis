@@ -1,0 +1,4 @@
+﻿walkability_class,Street density,Intersection density,Service density,Service diversity
+Low,0.164,0.111,0.023,0.058
+Moderate,0.567,0.452,0.151,0.333
+High,0.854,0.797,0.531,0.679
