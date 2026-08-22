@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software or repository in your research, please cite it using the metadata below."
+title: "Open-Data Walkability Analysis of Shahrekord, Iran"
+type: software
+
+authors:
+  - family-names: "Ghahreman Shahraki"
+    given-names: "Parisa"
+
+version: "1.0.0"
+date-released: 2026-08-22
+license: MIT
+
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.22056830
+
+repository-code: "https://github.com/ParisaGhahreman/shahrekord-walkability-analysis"
+
+keywords:
+  - walkability
+  - pedestrian network
+  - urban planning
+  - OpenStreetMap
+  - spatial analysis
+  - Shahrekord
+  - Iran
